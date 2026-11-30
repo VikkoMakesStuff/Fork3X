@@ -2,14 +2,15 @@
 name: Bug report
 about: Report a bug that needs a fix
 title: "[BUG] Where it happens - What's the bug"
-labels: bug
+labels: bug, enhancement
 assignees: VikkoMakesStuff
 
 ---
 
-**Report a bug, not bugs**
-
-Avoid creating "bug megathreads". Create separate issues for each bug so they can be fixed independently.
+- [ ] I am reporting one bug and not multiple of them
+- [ ] I respected the title structure
+- [ ] I checked that there wasn't another issue for this same bug
+- [ ] I confirm that I just checked everything without actually reading
 
 **Describe the bug**
 A clear and concise description of what the bug is.

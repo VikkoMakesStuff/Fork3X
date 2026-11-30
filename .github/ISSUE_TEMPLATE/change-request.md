@@ -7,10 +7,15 @@ assignees: VikkoMakesStuff
 
 ---
 
+**Please check these boxes if necessary:**
+- [ ] I am suggesting one change and not multiple ones
+- [ ] I checked that there wasn't a duplicate change request
+- [ ] I made sure I respected the title's structure
+- [ ] I am confident that this is a change request and not a feature request
+- [ ] I confirm that I just checked everything without actually reading
+
 **Is your change request related to a problem? Please describe.**
 A clear and concise description of what the problem is.
-
-A change request must be made when something doesn't work as you would've expected. If you think something is missing and want it added, a feature request (to add new features) must be created [here](https://github.com/VikkoMakesStuff/Fork3X/discussions/new?category=ideas).
 
 **Describe the solution you'd like**
 A clear and concise description of what you want to happen or want to change.
